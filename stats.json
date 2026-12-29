@@ -1,0 +1,48 @@
+{
+ "repo": "13000-wetlands-apis-for-agents-by-agentpopulation",
+ "title": "Wetlands API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 13258,
+ "unique_urls": 13258,
+ "services": 2721,
+ "formats": {
+  "json": 12703,
+  "xml": 49,
+  "geojson": 472,
+  "csv": 34
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5688,
+  "Government & Open Data": 4816,
+  "Hydrology & Oceans": 988,
+  "Transport & Mobility": 541,
+  "Environment": 480,
+  "Hazards": 218,
+  "Weather & Climate": 209,
+  "Energy": 171,
+  "Statistics & Economy": 44,
+  "Maritime": 30,
+  "Health": 30,
+  "Science": 22,
+  "Aviation": 18,
+  "Finance": 3
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `wetland, wetlands, marsh`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Wetlands_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 13258
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
